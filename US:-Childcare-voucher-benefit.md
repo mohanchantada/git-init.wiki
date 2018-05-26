@@ -30,7 +30,7 @@ Test scenario 3:
 Establish, if the existing T&Cs reflects the new amendments?
 Check the user can only continue to add to basket on accepting T&Cs.
 UI test: 
-* Ensure the checkbox, corresponding  to "Accept T&Cs" is functional i.e gets checked on click or tap (on mobiles)
+* Ensure the checkbox, corresponding  to "I confirm I have read and understand the key terms and conditions" is functional i.e gets checked on click or tap (on mobiles)
 * "Add to Basket" button gets highlighted only when the above checkbox is selected (or ticked)
 
 **The T&Cs must be accepted to Submit the Basket.**

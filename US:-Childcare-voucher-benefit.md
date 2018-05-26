@@ -12,6 +12,7 @@ The T&Cs must be accepted to Submit the Basket.
 * Presently, how much is paid to the employee in form of child benefits? (Break down of calculations)
 * Is this monthly? (or any other iterations?)
 * Is this ongoing benefit or how many months/years the employee can have this benefit?
+* Can this be changed? (Yes, by clicking 'Make changes' button)
 
 **AC1: You can only increase your monthly payment up to the allowed tax-free amount.**
 Test scenario 1:

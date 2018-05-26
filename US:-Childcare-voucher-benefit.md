@@ -39,5 +39,5 @@ Establish, if the existing T&Cs reflects the new amendments?
 Check the user can only continue to submit the basket on accepting T&Cs.
 UI test: 
 * Ensure the checkbox, corresponding  to "Accept T&Cs" is functional i.e it gets checked on click or tap (on mobiles)
-* "Submit" button gets highlighted only when the above checkbox is selected (or ticked)
+* "Confirm selection" button gets highlighted only when the above checkbox is selected (or ticked)
 
